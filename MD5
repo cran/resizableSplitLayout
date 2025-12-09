@@ -1,0 +1,13 @@
+817ec28d0a531d6a597a8f07d0f02f4d *DESCRIPTION
+07d5b91d4d650111634cd15f7dd9949e *NAMESPACE
+71a60053b4b1efb1c99728e8bd536af1 *R/resizableSplitLayout.R
+ae518b4f82acc9324989953cca991940 *inst/www/resizableSplitLayout/LICENSE.txt
+1a166cb1a9344a2a6b14afc3ef84f96b *inst/www/resizableSplitLayout/grips/horizontal.png
+aeed77a8b9081818ddf762cf8f7e2829 *inst/www/resizableSplitLayout/grips/vertical.png
+2e80f033ea34625bb6e43f66b66c2fe5 *inst/www/resizableSplitLayout/resizableSplitLayout.css
+8401632a181861027c1fe8e3d4a7e7e9 *inst/www/resizableSplitLayout/split.min.js
+5e2cf89741712c008f25e737d9e26373 *inst/www/resizableSplitLayout/split.min.js.map
+616828d515619b473ed227d27e1857bf *man/resizableSplitDemo.Rd
+bdd764c5744bdb86dcb620c92ff175db *man/resizableSplitUI.Rd
+e517740900380ba12278eecd7f68d04a *tests/testthat.R
+365d99eeb7aea8bbe4adf134d40c9fe8 *tests/testthat/test-resizableSplitLayout.R
